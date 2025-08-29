@@ -1,0 +1,46 @@
+* {				/* Common selector (styling for all)*/
+  box-sizing: border-box; /* adapts all the nested content to fit in the above object. Padding and borders included. Margins are not included (content-box is default, padding and borders not included, margin-box does not seem to work)*/
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f5f6f7;
+}
+
+.header {
+  text-align: center;
+  text-transform: uppercase;
+  padding: 32px;
+  background-color: #0a0a23;
+  color: #fff;
+  border-bottom: 4px solid #fdb347;
+}
+
+.gallery {
+  display: flex; 		  /* set flex box*/
+  flex-direction: row;  /* flex horizontal*/
+  flex-wrap: wrap;	  /* take into account the width: next row if it does not fit anymore */
+  justify-content: center; /*center in the direction of the flex box. In this case horizontal  row*/
+  align-items: center; 	/*center in the cross direction of the flex box. In this case vertical */
+  gap: 16px;			/* The gap CSS shorthand property sets the gaps, also known as gutters, between rows and columns. The gap property and its row-gap and column-gap sub-properties provide this functionality for flex, grid, and multi-column layout. You apply the property to the container element.*/ 
+  max-width: 1400px; 		/*maximum width of the gallery, thus the flex box*/
+  margin: 0 auto;			/* set margin to auto (horizontally) to center the flexbox (when width is bigger than max width)*/ 
+  padding: 20px 10px; /*separate title from gallery*/
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 350px;
+  height: 300px;
+  object-fit: cover;  /* Give your .gallery img selector the object-fit property and set it to cover. This will tell the image to fill the img container while maintaining aspect ratio, resulting in cropping to fit. */
+  border-radius: 10px; /*round the corners of the images */
+}
+
+.gallery::after {
+  content: "";
+  width: 350px;
+}
+
+
+

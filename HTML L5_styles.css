@@ -1,0 +1,54 @@
+body {
+  background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+}
+
+h1 {
+  color: white; 
+  font-size: 25px;
+  text-align: center;
+  margin: 2em 0 0 0 
+}
+
+p {
+  margin: 1em 0 0.4em 0;
+}
+
+p.header {
+  color: white;
+  font-size: 10px;
+  text-align: center;
+  margin: 0 0 2em 0; 
+}
+
+.field {
+  width: 95%;
+  min-height: 2.2em;
+  color: black; 
+  border: none;
+  border-radius: 3px;
+  margin: 0 0 1em 0;
+}
+
+fieldset {
+  width: 90%;
+  max-width: 500px;
+  min-width: 300px;
+  height: auto;
+  border: none;
+  margin: auto;
+  background-color: rgba(76, 21, 10, 0.85);
+  color: #f5f6f7;
+  font-family: Tahoma;
+  font-size: 16px;
+}
+
+.submit {
+  width: 95%; 
+  height: 2rem;
+  background-color: grey;
+  color: white;
+  border: none;
+  margin: 0.5em 0 2em 0;
+}
+
+
